@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+   <title>Kate's Birthday Photo Booth 🎉</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📸 Welcome to my Photo Booth!</h1>
+
+    <h2 id="countdown"></h2>
+
+    <video id="camera" autoplay playsinline></video>
+
+    <br><br>
+
+    <button id="startButton">Start Camera</button>
+    <button id="captureButton">Take Picture</button>
+
+    <br><br>
+
+    <canvas id="canvas" style="display:none;"></canvas>
+
+    <canvas id="photoStripCanvas"></canvas>
+
+    <br><br>
+
+    <button id="downloadButton" disabled>
+        ⬇ Download Photo Strip
+    </button>
+
+</div>
+
+<div id="flash"></div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

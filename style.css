@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ccfabe, hsl(83, 87%, 91%));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}video {
+    width: 500px;
+    max-width: 100%;
+    border-radius: 20px;
+    border: 6px solid white;
+    box-shadow: 0 10px 25px rgba(0,0,0,.25);
+#photo {
+    margin-top: 20px;
+    width: 500px;
+    max-width: 100%;
+    border-radius: 20px;
+    border: 6px solid white;
+}
+#countdown{
+    font-size:70px;
+    font-weight:bold;
+    color:white;
+    margin:20px;
+}
+
+#photoStrip{
+    width:320px;
+    background:white;
+    padding:20px;
+    margin:30px auto;
+    border-radius:20px;
+    box-shadow:0 15px 30px rgba(0,0,0,.25);
+    text-align:center;
+}
+
+#stripPhotos img{
+    width:280px;
+    border-radius:12px;
+    display:block;
+}
+#stripPhotos{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    align-items:center;
+}#photoStripCanvas{
+
+    margin-top:30px;
+
+    background:white;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.25);
+
+    width:360px;
+
+    max-width:100%;
+
+}#downloadButton {
+
+    margin-top: 20px;
+    padding: 15px 25px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    border: none;
+    border-radius: 15px;
+
+    background: #ff69b4;
+    color: white;
+
+    cursor: pointer;
+
+    transition: transform 0.2s, background 0.2s;
+}
+
+#downloadButton:hover {
+
+    background: #ff4fa3;
+    transform: scale(1.05);
+
+}#downloadButton:disabled {
+    background: #cccccc;
+    cursor: not-allowed;
+    transform: none;
+}#flash{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:white;
+    opacity:0;
+    pointer-events:none;
+    transition:opacity .12s ease;
+}
